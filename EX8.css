@@ -1,0 +1,25 @@
+p {
+
+width: 330px;
+border: 1px solid gray;
+}
+.normal { white-space: normal; }
+.pre    
+{ white-space: pre; }
+.pw     
+.pl     
+.nw     
+
+{ white-space: pre-wrap; }
+{ white-space: pre-line; }
+{ white-space: nowrap; }
+
+.esp {
+letter-spacing: 3px;
+word-spacing: 15px;
+}
+
+.ind {
+    text-indent: 40px;
+    line-height: 30px;
+}
