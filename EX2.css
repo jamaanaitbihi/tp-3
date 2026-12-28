@@ -1,12 +1,6 @@
-input:checked {
-outline: 2px solid green;
+/* Feuille de style additionnelle : EX2.css */
+/* Exemple :
+section {
+  border-radius: 12px;
 }
-
-input:enabled  { border: 2px solid blue; }
-input:disabled { background-color: #f8d7da; }
-
-input:read-write { background-color: #eaffea; }
-input:read-only  { background-color: #e0e0e0; }
-
-input:optional { font-style: italic; }
-input:required { border: 2px solid red; }
+*/
